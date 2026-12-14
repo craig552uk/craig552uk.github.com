@@ -78,7 +78,7 @@ Thrilling. Part post-apocalyptic, part mystery, part thriller. After so much hea
 
 ### The Anti-Christ, Twilight of the Idols & On The Genealogy of Morality - Frederich Nietzsche 
 
-Nietzsche challenges directly the ethic of pity. This is the most direct charge against my value _suffering matters_ in No Fixed Ground. Researching his claims I found that his argument is rhetorical, unargued, and even contradictory. He doesn’t offer a position stable enough to argue against, nor does he offer a coherent alternative. [Full write up here](/blog/2026-11-03-nietzsche/).
+Nietzsche challenges directly the ethic of pity. This is the most direct charge against my value _suffering matters_ in No Fixed Ground. Researching his claims I found that his argument is rhetorical, unargued, and even contradictory. He doesn’t offer a position stable enough to argue against, nor does he offer a coherent alternative. [Full write up here](/blog/2026-12-14-nietzsche/).
 
 ### The Presocratic Philosophers - Kirk, Raven, Schofield
 
