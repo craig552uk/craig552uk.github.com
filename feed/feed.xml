@@ -5,11 +5,91 @@
   <subtitle>This is a longer description about your blog.</subtitle>
   <link href="https://example.com/feed/feed.xml" rel="self" />
   <link href="https://example.com/" />
-  <updated>2026-11-24T00:00:00Z</updated>
+  <updated>2026-12-14T00:00:00Z</updated>
   <id>https://example.com/</id>
   <author>
     <name>Your Name</name>
   </author>
+  <entry>
+    <title>Nietzsche&#39;s Case Against Pity</title>
+    <link href="https://example.com/blog/2026-12-14-nietzsche/" />
+    <updated>2026-12-14T00:00:00Z</updated>
+    <id>https://example.com/blog/2026-12-14-nietzsche/</id>
+    <content type="html">&lt;p&gt;In my new book &lt;strong&gt;&lt;a href=&quot;https://example.com/no-fixed-ground/&quot;&gt;No Fixed Ground: On Living in Uncertainty&lt;/a&gt;&lt;/strong&gt; I argue that we can find stability for ourselves and society through a practice of honest reflection guided by the value that suffering matters.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Suffering is real, it has moral weight, and we should act to minimise it.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Suffering-based ethics have strong standing and are supported by Popper, Rorty and others, but support for them is not universal. The strongest charge against suffering-based ethics comes from Friedrich Nietzsche. Here, I look at his claims against &lt;em&gt;pity&lt;/em&gt; and attempt to understand the case he makes – that suffering-based ethics are harmful.&lt;/p&gt;
+&lt;h2 id=&quot;pity-is-harmful&quot;&gt;Pity is Harmful&lt;/h2&gt;
+&lt;p&gt;Nietzsche&#39;s main claim is that relieving suffering, pity, damages the process that produces strength, greatness and value. He asserts this several times throughout his works.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;Pity... has a depressive effect. You lose strength when you pity. And pity further intensifies and multiplies the loss of strength which in itself brings suffering to life... Pity preserves things that are ripe for decline, it defends things that have been disowned and condemned by life.&amp;quot;
+— &lt;em&gt;The Anti-Christ&lt;/em&gt;, §7&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;The weak and the failures should perish: first principle of &lt;em&gt;our&lt;/em&gt; love of humanity. And they should be helped to do this.&amp;quot;
+— &lt;em&gt;The Anti-Christ&lt;/em&gt;, §2&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;Our morality of sympathy... is one more expression of the physiological over-excitability that is characteristic of everything decadent.&amp;quot;
+— &lt;em&gt;Twilight of the Idols&lt;/em&gt;, &amp;quot;Skirmishes of an Untimely Man,&amp;quot; §37&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;He also offers a counterfactual assertion, that value would vanish if we could mature without ageing.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;If we were to abstract from our sensitivity and maturity, our physiological aging process, then our &#39;humanizing&#39; morality would immediately lose its value too — morality never has an inherent value.&amp;quot;
+— &lt;em&gt;Twilight of the Idols&lt;/em&gt;, &amp;quot;Skirmishes of an Untimely Man,&amp;quot; §37&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;These claims are made with rhetorical force, but they are assertions not arguments. The last offers the closest to an argument, but still isn&#39;t one; &lt;em&gt;why&lt;/em&gt; value would be lost remains unexplained.&lt;/p&gt;
+&lt;p&gt;Nietzsche does not provide an argument for his claim, but he does provide structure to his conception of suffering that helps us to understand him. He does not consider all relief of suffering to be equivalent and he offers a scheme for grading it.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;Individuals can be seen as representing either the ascending or the descending line of life. This gives you a canon for deciding the value of their selfishness.&amp;quot;
+— &lt;em&gt;Twilight of the Idols&lt;/em&gt;, &amp;quot;Skirmishes of an Untimely Man,&amp;quot; §33&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;But this is incomplete, there is no independent criteria for sorting &amp;quot;ascending&amp;quot; from &amp;quot;descending&amp;quot;. Without this, the scheme for ranking &amp;quot;selfishness&amp;quot; (pity) presupposes the same notion of selfishness that it is supposed to rank – his reasoning is circular.&lt;/p&gt;
+&lt;p&gt;So, his claim that pity is harmful stands on forceful rhetoric alone. He provides no argument for his claims, except for a counterfactual which is likewise unargued for. The only other structure he offers in relation to his conception is a ranking scheme which is circularly defined. In short, Nietzsche gives us an empty claim with nothing to argue against.&lt;/p&gt;
+&lt;p&gt;This isn&#39;t a refute of Nietzsche&#39;s charge against suffering-based ethics, but it does mean that the onus is on him (or his defenders) to assemble a position that&#39;s stable enough to argue against. On this reading of his work, he doesn&#39;t provide that.&lt;/p&gt;
+&lt;h2 id=&quot;nietzsches-conception-of-values&quot;&gt;Nietzsche&#39;s Conception of Values&lt;/h2&gt;
+&lt;p&gt;We can conceive of two types of values. The first are &lt;em&gt;floor-setting&lt;/em&gt;, which establish a minimum below which nothing is acceptable, and when you&#39;re above the floor the value has nothing further to demand of you. The second are &lt;em&gt;ceiling-seeking&lt;/em&gt;, which identify an ideal to strive towards with no natural stopping point.&lt;/p&gt;
+&lt;p&gt;Nietzsche&#39;s conception of values is the second kind, maximalist and unbounded.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;Liberal institutions stop being liberal as soon as they have been attained: after that, nothing damages freedom more terribly or more thoroughly than liberal institutions.&amp;quot;
+— &lt;em&gt;Twilight of the Idols&lt;/em&gt;, &amp;quot;Skirmishes of an Untimely Man,&amp;quot; §38&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;Not contentedness, but more power; not peace, but war; not virtue, but prowess (virtue in the style of the Renaissance, &lt;em&gt;virtù&lt;/em&gt;, moraline-free virtue).&amp;quot;
+— &lt;em&gt;The Anti-Christ&lt;/em&gt;, §2&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;em&gt;Suffering matters&lt;/em&gt; is floor-setting, minimal, negatively oriented. It compels action against suffering where it occurs, not to prevent suffering everywhere it &lt;em&gt;could&lt;/em&gt; occur. This is a different structure from values as Nietzsche conceives of them, which limits how much of his rhetoric against pity actually lands.&lt;/p&gt;
+&lt;h2 id=&quot;nietzsches-alternative-to-pity&quot;&gt;Nietzsche&#39;s Alternative to Pity&lt;/h2&gt;
+&lt;p&gt;Nietzsche rejects suffering-based ethics, but what virtue does he offer instead?&lt;/p&gt;
+&lt;p&gt;Unlike my claim that ethics can be chosen, for Nietzsche the singular virtue is &amp;quot;will to power&amp;quot; and this is innate.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;I consider life itself to be an instinct for growth, for endurance, for the accumulation of force, for power: when there is no will to power, there is decline.&amp;quot;
+— &lt;em&gt;The Anti-Christ&lt;/em&gt;, §7&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;But, in the same essay he contradicts this himself. He says that virtues &amp;quot;need to be our own invention&amp;quot;, which not only counters the point that the &amp;quot;will to power&amp;quot; is innate, but also is challenged in the next sentence. Virtues must meet a biological criteria, a &amp;quot;condition for life&amp;quot;, to avoid causing harm.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;A virtue needs to be our own invention, our own most personal need and self-defence: in any other sense, a virtue is just dangerous. Whatever is not a condition for life harms it.&amp;quot;
+— &lt;em&gt;The Anti-Christ&lt;/em&gt;, §11&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;On this reading, Nietzsche&#39;s concept of non-harmful virtues lacks consistency. Are they innate or invented? What is the &amp;quot;condition for life&amp;quot;, and how are virtues assessed against it? Nietzsche does not tell us.&lt;/p&gt;
+&lt;h2 id=&quot;are-value-judgements-true&quot;&gt;Are Value Judgements True?&lt;/h2&gt;
+&lt;p&gt;But the confusion continues. When discussing Socrates, Nietzsche rejects the truth of value based judgement. Which he holds as a general principle to dismiss Socrates and the &amp;quot;wisest men&amp;quot;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;Judgments, value judgments on life, for or against, can ultimately never be true: they have value only as symptoms, — in themselves, judgments like these are stupidities.&amp;quot;
+— &lt;em&gt;Twilight of the Idols&lt;/em&gt;, &amp;quot;The Problem of Socrates,&amp;quot; §2&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;But this condition is not held against himself. Held consistently, Nietzsche&#39;s own claims about values would be &amp;quot;stupidities&amp;quot;. Whether he argues against pity or in favour of &amp;quot;will to power&amp;quot; he indicts his own verdicts as symptoms of his physiology.&lt;/p&gt;
+&lt;p&gt;His only available reply is that &amp;quot;values judgement on life&amp;quot; are somehow different from values like pity. For this to hold he&#39;d need to provide some method for ranking values. But, as we&#39;ve seen, his &amp;quot;canon for deciding&amp;quot; rests on circular reasoning, so this isn&#39;t available to him.&lt;/p&gt;
+&lt;p&gt;On his own terms, Nietzsche cannot accept his own claims as true. On this reading, his position appears contradictory.&lt;/p&gt;
+&lt;h2 id=&quot;conclusion&quot;&gt;Conclusion&lt;/h2&gt;
+&lt;p&gt;I believe that a good life, and a good society, can be achieved by giving suffering moral weight in our decisions. Nietzsche claimed that this was not only wrong, but actively harmful.&lt;/p&gt;
+&lt;p&gt;But as we have seen, the strength of his argument relies on rhetorical flourish, not argument, and consequently lacks force. His charge is aimed at a conception of pity that is different in kind from that which I advocate, and where he does deploy reason, we find that he contradicts himself or relies on circular claims. We are forced to conclude that his claims are either poorly expressed or under examined.&lt;/p&gt;
+&lt;p&gt;Nietzsche claims that pity is harmful, but on examination we find that his argument is so poorly structured that he gives us little to argue against, which makes it no argument at all.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://example.com/no-fixed-ground/&quot;&gt;No Fixed Ground: On Living in Uncertainty&lt;/a&gt;&lt;/strong&gt; is available now on &lt;strong&gt;&lt;a href=&quot;https://www.amazon.com/No-Fixed-Ground-Living-Uncertainty/dp/B0HMM1C75W/&quot;&gt;Amazon US&lt;/a&gt;&lt;/strong&gt;, &lt;strong&gt;&lt;a href=&quot;https://www.amazon.co.uk/No-Fixed-Ground-Living-Uncertainty/dp/B0HMM1C75W/&quot;&gt;Amazon UK&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+</content>
+  </entry>
   <entry>
     <title>Stability is not Resilience</title>
     <link href="https://example.com/blog/2026-11-24-collapse/" />
@@ -359,72 +439,6 @@ This is a paragraph of text, with _italics_ and **bold**.
 &lt;p&gt;In the past, science fiction has inspired us to &lt;em&gt;literally&lt;/em&gt; fly to the moon. I believe that science fiction has a moral obligation to inspire us once again, to help imagine a future that is better than our present, to make us hope for it, fall in love with it and want to make it reality.&lt;/p&gt;
 &lt;p&gt;Feeling hopeless about our world, may be justified, but is not inevitable. I encourage you to &lt;a href=&quot;https://www.bbc.com/culture/article/20220113-the-sci-fi-genre-offering-radical-hope-for-living-better&quot;&gt;seek out hope and optimism&lt;/a&gt; and, most importantly, to share it.&lt;/p&gt;
 &lt;p&gt;Imagine the world you want. Write it with passion, and share it with love.&lt;/p&gt;
-&lt;p&gt;❤️&lt;/p&gt;
-</content>
-  </entry>
-  <entry>
-    <title>Near-Future World Building</title>
-    <link href="https://example.com/blog/2024-10-22-near-future-worldbuilding/" />
-    <updated>2024-10-22T00:00:00Z</updated>
-    <id>https://example.com/blog/2024-10-22-near-future-worldbuilding/</id>
-    <content type="html">&lt;p&gt;World building is, for me, one of the most enjoyable parts of writing fiction. Creating a world inside my head and exploring it through my characters is a lot of fun!&lt;/p&gt;
-&lt;p&gt;When a fictional world is set in the near future, I may want it to feel familiar and yet otherworldly. To do this, I begin by thinking about the world as it exists today, and imagining what our future might look like as a springboard into creating a fictional world. But I don&#39;t need to rely on my imagination alone.&lt;/p&gt;
-&lt;p&gt;There are many forecasts available to learn what the world might be like in the future. If you&#39;re looking to bake some plausibility into your world-building (and it&#39;s fine if you&#39;re not!) then you may find these resources useful.&lt;/p&gt;
-&lt;p&gt;I&#39;ve focussed on global-scale data for population, age demographics, economy, and climate change, but many of the linked resources also provide data for regions and countries. In my commentary I&#39;ve highlighted some interesting points made in these forecasts, but I&#39;d encourage you to explore further to get a sense of what is expected in different parts of world.&lt;/p&gt;
-&lt;h2 id=&quot;world-population&quot;&gt;World Population&lt;/h2&gt;
-&lt;p&gt;While the world&#39;s population continues to rise, population growth is slowing. The UN forecasts that global population will peak at 10.4 billion in 2086 and begin to fall before the end of the century. This growth will not be evenly distributed, with most population increase expected in Asia and Africa.&lt;/p&gt;
-&lt;p&gt;By 2100 it is expected that almost all people (85% globally) will live in urban areas.&lt;/p&gt;
-&lt;p&gt;In West Africa, a region of 9 cities including Abidjan and Lagos, is set to become the most densely populated region on the planet and could be home to 500 million people by 2100. The current largest urban area is the Greater Bay Area in China, home to 70 million people.&lt;/p&gt;
-&lt;p&gt;This may sound startling, but it could mean that in the future more people enjoy a higher quality of life than today.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;There are many examples — across broad areas of development — that suggest that, on average, living standards are higher in urban populations than in rural ones.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;picture&gt;&lt;source type=&quot;image/avif&quot; srcset=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/575aea6fDI-13083.avif 13083w&quot;&gt;&lt;source type=&quot;image/webp&quot; srcset=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/575aea6fDI-13083.webp 13083w&quot;&gt;&lt;img loading=&quot;lazy&quot; decoding=&quot;async&quot; src=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/575aea6fDI-13083.png&quot; alt=&quot;World population growth, 1700-2100&quot; width=&quot;13083&quot; height=&quot;9584&quot;&gt;&lt;/picture&gt;
-&lt;picture&gt;&lt;source type=&quot;image/avif&quot; srcset=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/iWekXYzlvH-3400.avif 3400w&quot;&gt;&lt;source type=&quot;image/webp&quot; srcset=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/iWekXYzlvH-3400.webp 3400w&quot;&gt;&lt;img loading=&quot;lazy&quot; decoding=&quot;async&quot; src=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/iWekXYzlvH-3400.png&quot; alt=&quot;Population by world region, 1800-2100&quot; width=&quot;3400&quot; height=&quot;2706&quot;&gt;&lt;/picture&gt;
-&lt;p&gt;&lt;strong&gt;Resources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://ourworldindata.org/grapher/population-regions-with-projections&quot;&gt;Our World In Data: Population by Region Chart&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://ourworldindata.org/world-population-growth-past-future&quot;&gt;Two centuries of rapid global population growth will come to an end&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://es.weforum.org/videos/we-are-entering-the-era-of-the-megalopolis-supercities-connected-by-urban-sprawl/&quot;&gt;We are Entering the Era of the Megalopolis, Supercities Connected by Urban Sprawl&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://ourworldindata.org/urbanization&quot;&gt;Our World in Data: Urbanisation&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;age-demographics&quot;&gt;Age Demographics&lt;/h2&gt;
-&lt;p&gt;Through the rest of the century life expectancy will continue to rise. Most people can expect to live longer, but this does not mean that the population as a whole will be older.&lt;/p&gt;
-&lt;p&gt;Right now there are relatively few people of working age compared to those who are not (the so-called &amp;quot;ageing population&amp;quot; crisis). &lt;s&gt;But due to shifts in the demographic make-up, the working age share of the population is expected to begin rising by 2040, and continue to rise through the end of the century.&lt;/s&gt; EDIT: This is incorrect. I&#39;d mis-read the chart. In truth the exact opposite is true and non-working people will increase relative to the working population from the present onwards.&lt;/p&gt;
-&lt;picture&gt;&lt;source type=&quot;image/avif&quot; srcset=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/KP8Ww6WxiO-3000.avif 3000w&quot;&gt;&lt;source type=&quot;image/webp&quot; srcset=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/KP8Ww6WxiO-3000.webp 3000w&quot;&gt;&lt;img loading=&quot;lazy&quot; decoding=&quot;async&quot; src=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/KP8Ww6WxiO-3000.png&quot; alt=&quot;Population pyramid, 1950-2100&quot; width=&quot;3000&quot; height=&quot;2082&quot;&gt;&lt;/picture&gt;
-&lt;picture&gt;&lt;source type=&quot;image/avif&quot; srcset=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/RQGtJ7ILqm-3400.avif 3400w&quot;&gt;&lt;source type=&quot;image/webp&quot; srcset=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/RQGtJ7ILqm-3400.webp 3400w&quot;&gt;&lt;img loading=&quot;lazy&quot; decoding=&quot;async&quot; src=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/RQGtJ7ILqm-3400.png&quot; alt=&quot;Age dependency ration 1950-2100&quot; width=&quot;3400&quot; height=&quot;2400&quot;&gt;&lt;/picture&gt;
-&lt;p&gt;&lt;strong&gt;Resources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://ourworldindata.org/age-structure&quot;&gt;Our World in Data: Age Structure&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;global-economy&quot;&gt;Global Economy&lt;/h2&gt;
-&lt;p&gt;The growth of population in Asia and Africa will drive economic growth in these regions. By the end of the century, most of the world&#39;s economy will be focussed in these areas.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;The big gainer will be Africa, whose share in GWP will rise from 5% in 2020 to 39% in 2100. Within Africa, the growth in the global share will be slowest in Northern and Southern Africa, with their combined regional share falling from 49% in 2020 to 14% in 2100. The fastest growth will be in Eastern Africa, whose regional share will rise from 17% in 2020 to 35% in 2100.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Relatedly, the share of people living in extreme poverty worldwide is expected fall below 2% in 2050, down from 8% in 2023. The World Bank defines extreme poverty as living on less than $2.15 a day.&lt;/p&gt;
-&lt;picture&gt;&lt;source type=&quot;image/avif&quot; srcset=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/coHeJf5Uv_-1076.avif 1076w&quot;&gt;&lt;source type=&quot;image/webp&quot; srcset=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/coHeJf5Uv_-1076.webp 1076w&quot;&gt;&lt;img loading=&quot;lazy&quot; decoding=&quot;async&quot; src=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/coHeJf5Uv_-1076.png&quot; alt=&quot;GDP of world regions 2020-2100&quot; width=&quot;1076&quot; height=&quot;788&quot;&gt;&lt;/picture&gt;
-&lt;p&gt;&lt;strong&gt;Resources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://www.ubss.edu.au/articles/2022/july/what-will-the-world-economy-look-like-in-2100/&quot;&gt;What will the world economy look like in 2100?&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://www.weforum.org/agenda/2023/04/extreme-poverty-eradicated-growth-think-tank/&quot;&gt;Eradicating extreme poverty by 2050?&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;climate-change&quot;&gt;Climate Change&lt;/h2&gt;
-&lt;p&gt;It&#39;s not possible to forecast the near-future, without considering the effects of climate change. Forecast scenarios vary, and are heavily dependent on action taken today, but it is clear that the world will be warmer, and sea levels will be higher.&lt;/p&gt;
-&lt;p&gt;Tools like the &lt;a href=&quot;https://sealevel.nasa.gov/ipcc-ar6-sea-level-projection-tool&quot;&gt;NASA Sea Level Projection Tool&lt;/a&gt; and &lt;a href=&quot;https://www.floodmap.net&quot;&gt;World Flood Map&lt;/a&gt; can be used to visualise the effects of climate change on sea levels and coastal communities.&lt;/p&gt;
-&lt;picture&gt;&lt;source type=&quot;image/avif&quot; srcset=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/qKpJOYvX8r-1348.avif 1348w&quot;&gt;&lt;source type=&quot;image/webp&quot; srcset=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/qKpJOYvX8r-1348.webp 1348w&quot;&gt;&lt;img loading=&quot;lazy&quot; decoding=&quot;async&quot; src=&quot;https://example.com/blog/2024-10-22-near-future-worldbuilding/qKpJOYvX8r-1348.png&quot; alt=&quot;Global surface temperature and September Arctic sea ice, 1950-2100&quot; width=&quot;1348&quot; height=&quot;1400&quot;&gt;&lt;/picture&gt;
-&lt;p&gt;&lt;strong&gt;Resources:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf&quot;&gt;IPCC Summary for Policy Makers&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://www.ipcc.ch/report/ar6/syr/&quot;&gt;IPCC CLIMATE CHANGE 2023&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://sealevel.nasa.gov/ipcc-ar6-sea-level-projection-tool&quot;&gt;NASA Sea Level Projection Tool&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://www.floodmap.net&quot;&gt;World Flood Map&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;a-bright-future&quot;&gt;A Bright Future?&lt;/h2&gt;
-&lt;p&gt;The above are just a handful of resources showing what the world might look like in the near-future. While the population will be larger, more people will live longer and experience a higher quality of life than today - especially in Africa.&lt;/p&gt;
-&lt;p&gt;I hope that you find these resources useful in your world-building, but also I hope that you find them interesting in their own right. It is easy for us to feel despondent about the world, but there are many reasons to feel good about our future.&lt;/p&gt;
-&lt;p&gt;If you&#39;re interested in this topic, I&#39;d recommend the excellent book &lt;a href=&quot;https://www.gapminder.org/factfulness-book/&quot;&gt;Factfulness by the late Hans Rosling&lt;/a&gt; which makes a strong case for optimism.&lt;/p&gt;
-&lt;p&gt;Take care and happy writing!&lt;/p&gt;
 &lt;p&gt;❤️&lt;/p&gt;
 </content>
   </entry>
